@@ -4,7 +4,7 @@
   "collection": "distributed-systems-skills-for-go",
   "version": "0.4.0",
   "source_repository": "https://github.com/ashwingopalsamy/golangskills.com",
-  "source_commit": "e685c13dce9787bcc4e0f486ad9196833c0fddc6",
+  "source_commit": "04f732d96141e5667c6545f176170a5a4ae36d4f",
   "skills": [
     "go-concurrency-lifecycle",
     "go-data-consistency",
