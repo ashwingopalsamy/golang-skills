@@ -12,7 +12,7 @@ export function GET() {
     "Install from the canonical repository:",
     "",
     "```sh",
-    "npx skills add ashwingopalsamy/golangskills.com",
+    "npx skills add ashwingopalsamy/golang-skills",
     "```",
     "",
     `Installation guide: ${siteOrigin}/skill.html`,
@@ -23,6 +23,6 @@ export function GET() {
   for (const collection of collections) lines.push(`- [${collection.display_name}](${siteOrigin}${collection.route}) — ${collection.description} (${collection.skill_count} skills)`);
   lines.push("", "## Skills", "");
   for (const skill of skills) lines.push(`- [${skill.display_name}](${siteOrigin}${skill.route}) — ${skill.description}`);
-  lines.push("", `Canonical source: https://github.com/ashwingopalsamy/golangskills.com`, "");
+  lines.push("", `Canonical source: https://github.com/ashwingopalsamy/golang-skills`, "");
   return new Response(lines.join("\n"), { headers: { "Content-Type": "text/markdown; charset=utf-8" } });
 }

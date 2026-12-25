@@ -14,10 +14,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ashwingopalsamy/golangskills.com/internal/artifact"
-	"github.com/ashwingopalsamy/golangskills.com/internal/corpus"
-	"github.com/ashwingopalsamy/golangskills.com/internal/evaluation"
-	"github.com/ashwingopalsamy/golangskills.com/internal/research"
+	"github.com/ashwingopalsamy/golang-skills/internal/artifact"
+	"github.com/ashwingopalsamy/golang-skills/internal/corpus"
+	"github.com/ashwingopalsamy/golang-skills/internal/evaluation"
+	"github.com/ashwingopalsamy/golang-skills/internal/research"
 )
 
 func main() {
@@ -736,7 +736,7 @@ func runAudit(arguments []string, output io.Writer) error {
 	flags := flag.NewFlagSet("audit refs", flag.ContinueOnError)
 	flags.SetOutput(io.Discard)
 	referenceRoot := flags.String("refs", "", "directory containing reference repositories")
-	repositoryRoot := flags.String("root", "", "golangskills.com repository root")
+	repositoryRoot := flags.String("root", "", "golang-skills repository root")
 	verifiedOn := flags.String("verified-on", time.Now().UTC().Format("2006-01-02"), "verification date")
 	if err := flags.Parse(arguments[1:]); err != nil {
 		return err

@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/ashwingopalsamy/golangskills.com/internal/corpus"
+	"github.com/ashwingopalsamy/golang-skills/internal/corpus"
 )
 
 // MatrixOptions selects the same canonical cases across all arms and then

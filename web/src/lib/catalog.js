@@ -18,7 +18,7 @@ const collections = catalog.collections.map((collection) => {
     slug,
     route: `/collections/${slug}/`,
     logoPath: `/assets/${slug}-logo.png`,
-    sourceUrl: `https://github.com/ashwingopalsamy/golangskills.com/blob/main/docs/collections/${slug}.md`,
+    sourceUrl: `https://github.com/ashwingopalsamy/golang-skills/blob/main/docs/collections/${slug}.md`,
     skills: [],
   };
 });
@@ -48,9 +48,9 @@ const skills = catalog.skills.map((skill) => {
     complements: metadata.relations?.complements ?? [],
     overlaps: metadata.relations?.overlaps ?? [],
     headings,
-    sourceUrl: `https://github.com/ashwingopalsamy/golangskills.com/blob/main/${skill.path}/SKILL.md`,
-    metadataUrl: `https://github.com/ashwingopalsamy/golangskills.com/blob/main/${skill.path}/skill.json`,
-    evaluationsUrl: `https://github.com/ashwingopalsamy/golangskills.com/blob/main/${skill.path}/evals.json`,
+    sourceUrl: `https://github.com/ashwingopalsamy/golang-skills/blob/main/${skill.path}/SKILL.md`,
+    metadataUrl: `https://github.com/ashwingopalsamy/golang-skills/blob/main/${skill.path}/skill.json`,
+    evaluationsUrl: `https://github.com/ashwingopalsamy/golang-skills/blob/main/${skill.path}/evals.json`,
   };
   collection.skills.push(result);
   return result;

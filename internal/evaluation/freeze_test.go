@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ashwingopalsamy/golangskills.com/internal/corpus"
+	"github.com/ashwingopalsamy/golang-skills/internal/corpus"
 )
 
 func TestHoldoutCommitmentConcealsCasesAndDetectsMutation(t *testing.T) {

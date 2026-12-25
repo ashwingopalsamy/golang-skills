@@ -72,7 +72,7 @@ export function GET() {
     <main id="main">
       <article class="install-document page-width">
         <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./index.html">Catalog</a><span aria-hidden="true">/</span><span aria-current="page">Install guide</span></nav>
-        <p class="guide-source">Canonical guide: <a href="https://github.com/ashwingopalsamy/golangskills.com/blob/main/docs/install.md">docs/install.md <span aria-hidden="true">↗</span></a></p>
+        <p class="guide-source">Canonical guide: <a href="https://github.com/ashwingopalsamy/golang-skills/blob/main/docs/install.md">docs/install.md <span aria-hidden="true">↗</span></a></p>
         <div class="install-document-body">${guide}</div>
       </article>
     </main>
@@ -84,8 +84,8 @@ export function GET() {
       </a>
       <nav class="footer-links" aria-label="Project resources">
         <a href="./skill.html">Install guide</a><a href="./sitemap.md">Sitemap</a><a href="./llms.txt">LLM context</a>
-        <a href="./.well-known/agents.md">Agent guide</a><a href="https://github.com/ashwingopalsamy/golangskills.com">GitHub source</a>
-        <a href="https://github.com/ashwingopalsamy/golangskills.com/blob/main/LICENSE">Apache-2.0</a>
+        <a href="./.well-known/agents.md">Agent guide</a><a href="https://github.com/ashwingopalsamy/golang-skills">GitHub source</a>
+        <a href="https://github.com/ashwingopalsamy/golang-skills/blob/main/LICENSE">Apache-2.0</a>
       </nav>
       <p class="footer-note">Independent project. Not endorsed by Google or the Go project.</p>
     </footer>

@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ashwingopalsamy/golangskills.com/internal/corpus"
-	"github.com/ashwingopalsamy/golangskills.com/internal/research"
+	"github.com/ashwingopalsamy/golang-skills/internal/corpus"
+	"github.com/ashwingopalsamy/golang-skills/internal/research"
 )
 
 func TestArmValidationSeparatesPortableManifestFromInstalledSnapshots(t *testing.T) {

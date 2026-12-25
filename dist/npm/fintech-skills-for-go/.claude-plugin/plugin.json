@@ -17,6 +17,6 @@
   ],
   "license": "Apache-2.0",
   "name": "fintech-skills-for-go",
-  "repository": "https://github.com/ashwingopalsamy/golangskills.com",
+  "repository": "https://github.com/ashwingopalsamy/golang-skills",
   "version": "0.4.0"
 }

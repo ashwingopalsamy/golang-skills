@@ -1,9 +1,9 @@
 # Go skills for serious systems
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ashwingopalsamy/golangskills.com/main/plugins/engineering-skills-for-go/assets/logo.png" width="150" alt="Go: Production Engineering gopher" />
-  <img src="https://raw.githubusercontent.com/ashwingopalsamy/golangskills.com/main/plugins/distributed-systems-skills-for-go/assets/logo.png" width="150" alt="Go: Distributed Systems gopher" />
-  <img src="https://raw.githubusercontent.com/ashwingopalsamy/golangskills.com/main/plugins/fintech-skills-for-go/assets/logo.png" width="150" alt="Go: Fintech gopher" />
+  <img src="https://raw.githubusercontent.com/ashwingopalsamy/golang-skills/main/plugins/engineering-skills-for-go/assets/logo.png" width="150" alt="Go: Production Engineering gopher" />
+  <img src="https://raw.githubusercontent.com/ashwingopalsamy/golang-skills/main/plugins/distributed-systems-skills-for-go/assets/logo.png" width="150" alt="Go: Distributed Systems gopher" />
+  <img src="https://raw.githubusercontent.com/ashwingopalsamy/golang-skills/main/plugins/fintech-skills-for-go/assets/logo.png" width="150" alt="Go: Fintech gopher" />
 </p>
 
 <p align="center">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ashwingopalsamy/golangskills.com/releases/tag/v0.4.1"><img src="https://img.shields.io/github/v/release/ashwingopalsamy/golangskills.com?label=release&color=00ADD8" alt="v0.4.1 release" /></a>
-  <a href="https://github.com/ashwingopalsamy/golangskills.com/actions"><img src="https://img.shields.io/github/actions/workflow/status/ashwingopalsamy/golangskills.com/validate.yml?label=checks&color=2ea44f" alt="checks" /></a>
-  <a href="https://github.com/ashwingopalsamy/golangskills.com/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ashwingopalsamy/golangskills.com?color=blue" alt="Apache-2.0" /></a>
+  <a href="https://github.com/ashwingopalsamy/golang-skills/releases/tag/v0.4.1"><img src="https://img.shields.io/github/v/release/ashwingopalsamy/golang-skills?label=release&color=00ADD8" alt="v0.4.1 release" /></a>
+  <a href="https://github.com/ashwingopalsamy/golang-skills/actions"><img src="https://img.shields.io/github/actions/workflow/status/ashwingopalsamy/golang-skills/validate.yml?label=checks&color=2ea44f" alt="checks" /></a>
+  <a href="https://github.com/ashwingopalsamy/golang-skills/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ashwingopalsamy/golang-skills?color=blue" alt="Apache-2.0" /></a>
   <img src="https://img.shields.io/badge/Go-1.24%20%7C%201.25%20%7C%201.26%20%7C%201.27-00ADD8" alt="Go versions" />
 </p>
 
@@ -31,7 +31,7 @@ Three focused Go collections for ChatGPT, Codex, Claude Code, Cursor, OpenCode, 
 Install the whole family from the canonical source:
 
 ```sh
-npx skills add ashwingopalsamy/golangskills.com
+npx skills add ashwingopalsamy/golang-skills
 ```
 
 Or use a generated collection package in the Codex/ChatGPT plugin directory:

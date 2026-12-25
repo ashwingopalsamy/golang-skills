@@ -22,7 +22,7 @@ The package is data-only. npm installation does not run a lifecycle script or ch
 The open Skills CLI installs directly from the canonical repository:
 
 ```sh
-npx skills add ashwingopalsamy/golangskills.com
+npx skills add ashwingopalsamy/golang-skills
 ```
 
 ## Contents
@@ -34,4 +34,4 @@ npx skills add ashwingopalsamy/golangskills.com
 - `go-service-resilience`
 - `review-go-distributed-change`
 
-Source repository: https://github.com/ashwingopalsamy/golangskills.com
+Source repository: https://github.com/ashwingopalsamy/golang-skills

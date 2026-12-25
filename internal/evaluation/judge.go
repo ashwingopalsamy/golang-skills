@@ -30,7 +30,7 @@ var (
 	skillMentionPattern   = regexp.MustCompile(`(?i)(\$|\.agents/skills/)[a-z0-9][a-z0-9-]*`)
 	installedSkillPattern = regexp.MustCompile(`\.agents/skills/([a-z0-9][a-z0-9-]*)`)
 	armIdentityAliases    = map[string][]string{
-		"ours":               {"ashwingopalsamy/golangskills.com", "Go Engineering Skills by Ashwin Gopalsamy", "golangskills.com", "Ashwin Gopalsamy"},
+		"ours":               {"ashwingopalsamy/golang-skills", "Go Engineering Skills by Ashwin Gopalsamy", "golangskills.com", "Ashwin Gopalsamy"},
 		"cc-skills-golang":   {"samber/cc-skills-golang", "samber"},
 		"cxuu-golang-skills": {"cxuu/golang-skills", "cxuu"},
 		"go-skills":          {"spf13/go-skills", "spf13"},

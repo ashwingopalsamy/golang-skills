@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ashwingopalsamy/golangskills.com/internal/corpus"
+	"github.com/ashwingopalsamy/golang-skills/internal/corpus"
 )
 
 func TestScoreRouting(t *testing.T) {

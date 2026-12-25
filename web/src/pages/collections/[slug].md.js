@@ -17,7 +17,7 @@ export function GET({ props }) {
     "Install all collections from the canonical repository:",
     "",
     "```sh",
-    "npx skills add ashwingopalsamy/golangskills.com",
+    "npx skills add ashwingopalsamy/golang-skills",
     "```",
     "",
     "## Skills",

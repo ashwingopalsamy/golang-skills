@@ -6,13 +6,13 @@ Publisher: Ashwin Gopalsamy
 
 Developer website: https://ashwingopalsamy.in
 
-Product website: https://github.com/ashwingopalsamy/golangskills.com
+Product website: https://github.com/ashwingopalsamy/golang-skills
 
-Support: https://github.com/ashwingopalsamy/golangskills.com/blob/main/docs/support.md
+Support: https://github.com/ashwingopalsamy/golang-skills/blob/main/docs/support.md
 
-Privacy: https://github.com/ashwingopalsamy/golangskills.com/blob/main/docs/privacy.md
+Privacy: https://github.com/ashwingopalsamy/golang-skills/blob/main/docs/privacy.md
 
-Terms: https://github.com/ashwingopalsamy/golangskills.com/blob/main/docs/terms.md
+Terms: https://github.com/ashwingopalsamy/golang-skills/blob/main/docs/terms.md
 
 Category: Developer Tools
 

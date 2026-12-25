@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/ashwingopalsamy/golangskills.com/internal/corpus"
+	"github.com/ashwingopalsamy/golang-skills/internal/corpus"
 )
 
 func TestPlanMatrixCellsSelectsSameCasesAndRandomizesAllArms(t *testing.T) {

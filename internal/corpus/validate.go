@@ -15,7 +15,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/ashwingopalsamy/golangskills.com/internal/research"
+	"github.com/ashwingopalsamy/golang-skills/internal/research"
 )
 
 const (

@@ -24,7 +24,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ashwingopalsamy/golangskills.com.git"
+    "url": "git+https://github.com/ashwingopalsamy/golang-skills.git"
   },
   "homepage": "https://golangskills.com",
   "files": [

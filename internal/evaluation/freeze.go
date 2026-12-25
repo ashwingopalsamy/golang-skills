@@ -20,7 +20,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ashwingopalsamy/golangskills.com/internal/corpus"
+	"github.com/ashwingopalsamy/golang-skills/internal/corpus"
 )
 
 const (

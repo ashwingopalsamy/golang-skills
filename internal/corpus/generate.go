@@ -440,14 +440,14 @@ func buildCodexPluginManifest(spec collectionSpec) pluginManifest {
 	return pluginManifest{
 		Name: spec.Name, Version: collectionVersion, Description: spec.LongDescription,
 		Author:   pluginAuthor{Name: "Ashwin Gopalsamy", URL: "https://ashwingopalsamy.in"},
-		Homepage: "https://golangskills.com", Repository: "https://github.com/ashwingopalsamy/golangskills.com",
+		Homepage: "https://golangskills.com", Repository: "https://github.com/ashwingopalsamy/golang-skills",
 		License: "Apache-2.0", Keywords: spec.Keywords, Skills: "./skills/",
 		Interface: pluginInterface{
 			DisplayName: spec.DisplayName, ShortDescription: spec.ShortDescription, LongDescription: spec.LongDescription,
 			DeveloperName: "Ashwin Gopalsamy", Category: "Developer Tools",
-			WebsiteURL:        "https://github.com/ashwingopalsamy/golangskills.com",
-			PrivacyPolicyURL:  "https://github.com/ashwingopalsamy/golangskills.com/blob/main/docs/privacy.md",
-			TermsOfServiceURL: "https://github.com/ashwingopalsamy/golangskills.com/blob/main/docs/terms.md",
+			WebsiteURL:        "https://github.com/ashwingopalsamy/golang-skills",
+			PrivacyPolicyURL:  "https://github.com/ashwingopalsamy/golang-skills/blob/main/docs/privacy.md",
+			TermsOfServiceURL: "https://github.com/ashwingopalsamy/golang-skills/blob/main/docs/terms.md",
 			Capabilities:      spec.Capabilities,
 			DefaultPrompt:     spec.DefaultPrompts,
 			BrandColor:        "#071A2B", ComposerIcon: "./assets/composer-icon.png", Logo: "./assets/logo.png",
@@ -459,7 +459,7 @@ func buildClaudePlugin(spec collectionSpec) map[string]any {
 	return map[string]any{
 		"name": spec.Name, "version": collectionVersion, "description": spec.LongDescription,
 		"author":   map[string]string{"name": "Ashwin Gopalsamy", "url": "https://ashwingopalsamy.in"},
-		"homepage": "https://golangskills.com", "repository": "https://github.com/ashwingopalsamy/golangskills.com",
+		"homepage": "https://golangskills.com", "repository": "https://github.com/ashwingopalsamy/golang-skills",
 		"license": "Apache-2.0", "keywords": spec.Keywords,
 	}
 }

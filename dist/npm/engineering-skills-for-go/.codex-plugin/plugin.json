@@ -7,7 +7,7 @@
     "url": "https://ashwingopalsamy.in"
   },
   "homepage": "https://golangskills.com",
-  "repository": "https://github.com/ashwingopalsamy/golangskills.com",
+  "repository": "https://github.com/ashwingopalsamy/golang-skills",
   "license": "Apache-2.0",
   "keywords": [
     "go",
@@ -31,9 +31,9 @@
       "Test and diagnose Go software",
       "Review Go changes"
     ],
-    "websiteURL": "https://github.com/ashwingopalsamy/golangskills.com",
-    "privacyPolicyURL": "https://github.com/ashwingopalsamy/golangskills.com/blob/main/docs/privacy.md",
-    "termsOfServiceURL": "https://github.com/ashwingopalsamy/golangskills.com/blob/main/docs/terms.md",
+    "websiteURL": "https://github.com/ashwingopalsamy/golang-skills",
+    "privacyPolicyURL": "https://github.com/ashwingopalsamy/golang-skills/blob/main/docs/privacy.md",
+    "termsOfServiceURL": "https://github.com/ashwingopalsamy/golang-skills/blob/main/docs/terms.md",
     "defaultPrompt": [
       "Review this Go change for correctness and production risk. Report concrete, causal findings only; skip style comments.",
       "Diagnose this Go production issue from evidence. Find the failure mechanism, what to measure next, and the smallest safe fix.",

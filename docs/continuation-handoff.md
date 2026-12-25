@@ -20,7 +20,7 @@ All three version 0.4.0 plugins are published. The Production Engineering releas
 
 The three public endpoints resolve. Their unauthenticated HTML shell does not expose listing metadata, so the names and published states above are the owner-confirmed portal record rather than an inference from the public page body. No moderation feedback was reported at publication time.
 
-GitHub release [`v0.4.0`](https://github.com/ashwingopalsamy/golangskills.com/releases/tag/v0.4.0) was published from `acadc48` with all three OpenAI ZIPs, npm tarballs, portable archives, catalogs, provenance, and separate checksum manifests. The coordinated implementation commits are `072dbdc`, `be1b392`, and `acadc48`.
+GitHub release [`v0.4.0`](https://github.com/ashwingopalsamy/golang-skills/releases/tag/v0.4.0) was published from `acadc48` with all three OpenAI ZIPs, npm tarballs, portable archives, catalogs, provenance, and separate checksum manifests. The coordinated implementation commits are `072dbdc`, `be1b392`, and `acadc48`.
 
 ## Goal and evidence boundary
 
@@ -32,7 +32,7 @@ Do not rerun the public runtime-reload/cutover case three times. Its completed a
 
 ## Repository and Git state
 
-- Public repository: `ashwingopalsamy/golangskills.com`; use `gh` and git, never the in-app browser, for GitHub operations.
+- Public repository: `ashwingopalsamy/golang-skills`; use `gh` and git, never the in-app browser, for GitHub operations.
 - Working branch: `codex/category-leader`; both it and remote `main` contain the v0.4.0 publication commit `acadc48`.
 - Portable-reference milestone: `97ec8ff feat: support portable benchmark reference roots`.
 - Latest canonical source milestone: `043ce19 feat: deepen process hedging and business-time invariants`.

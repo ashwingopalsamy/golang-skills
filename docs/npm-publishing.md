@@ -1,6 +1,6 @@
 # Publishing the npm collections
 
-The npm organization is `golangskills`. The public package scope is `@golangskills`; `golangskills.com` remains the project website and GitHub repository identity.
+The npm organization is `golangskills`. The public package scope is `@golangskills`; `golangskills.com` remains the project website, and the GitHub repository is `ashwingopalsamy/golang-skills`.
 
 ## Packages
 
@@ -63,7 +63,7 @@ After each package exists, configure npm Trusted Publishing with these exact val
 
 - Provider: GitHub Actions
 - Organization or user: `ashwingopalsamy`
-- Repository: `golangskills.com`
+- Repository: `golang-skills`
 - Workflow filename: `publish-npm.yml`
 - Environment: `npm-publish`
 - Allowed action: `npm publish`
@@ -75,7 +75,7 @@ The workflow uses GitHub OIDC and publishes all three packages from a signed `v*
 The npm packages are versioned artifacts. The open Skills CLI continues to install from the canonical GitHub source:
 
 ```sh
-npx skills add ashwingopalsamy/golangskills.com
+npx skills add ashwingopalsamy/golang-skills
 ```
 
 See [docs/install.md](install.md) for the generated Codex, Claude Code, Cursor, and OpenCode layouts.

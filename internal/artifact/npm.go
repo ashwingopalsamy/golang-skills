@@ -13,7 +13,7 @@ import (
 
 const (
 	npmScope            = "@golangskills"
-	npmRepositoryURL    = "git+https://github.com/ashwingopalsamy/golangskills.com.git"
+	npmRepositoryURL    = "git+https://github.com/ashwingopalsamy/golang-skills.git"
 	npmHomepage         = "https://golangskills.com"
 	npmAuthorName       = "Ashwin Gopalsamy"
 	npmAuthorURL        = "https://ashwingopalsamy.in"
@@ -219,7 +219,7 @@ func renderNPMCollection(repoRoot, stage string, collection npmCollection, versi
 		PackageName:      packageName,
 		Collection:       collection.Name,
 		Version:          version,
-		SourceRepository: "https://github.com/ashwingopalsamy/golangskills.com",
+		SourceRepository: "https://github.com/ashwingopalsamy/golang-skills",
 		SourceCommit:     commit,
 		Skills:           append([]string{}, collection.Skills...),
 		ClientLayouts: map[string]string{
@@ -246,7 +246,7 @@ func renderNPMCollection(repoRoot, stage string, collection npmCollection, versi
 		if filename == "THIRD_PARTY_NOTICES.md" {
 			content = []byte(strings.ReplaceAll(string(content),
 				"](research/corpus-lock.json)",
-				"](https://github.com/ashwingopalsamy/golangskills.com/blob/main/research/corpus-lock.json)"))
+				"](https://github.com/ashwingopalsamy/golang-skills/blob/main/research/corpus-lock.json)"))
 		}
 		if err := writeFile(filepath.Join(stage, filename), content); err != nil {
 			return fmt.Errorf("write %s: %w", filename, err)
@@ -272,12 +272,12 @@ func renderNPMReadme(collection npmCollection, packageName, version string) stri
 	output.WriteString("- OpenCode: copy `opencode/.agents/skills/` into the project’s `.agents/skills/` directory.\n\n")
 	output.WriteString("## GitHub discovery\n\n")
 	output.WriteString("The open Skills CLI installs directly from the canonical repository:\n\n")
-	output.WriteString("```sh\nnpx skills add ashwingopalsamy/golangskills.com\n```\n\n")
+	output.WriteString("```sh\nnpx skills add ashwingopalsamy/golang-skills\n```\n\n")
 	output.WriteString("## Contents\n\n")
 	for _, skill := range collection.Skills {
 		fmt.Fprintf(&output, "- `%s`\n", skill)
 	}
-	output.WriteString("\nSource repository: https://github.com/ashwingopalsamy/golangskills.com\n")
+	output.WriteString("\nSource repository: https://github.com/ashwingopalsamy/golang-skills\n")
 	return output.String()
 }
 

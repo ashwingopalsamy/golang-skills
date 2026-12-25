@@ -3,7 +3,7 @@ import { resolve } from "node:path";
 import { repositoryRoot } from "./catalog.js";
 
 const source = readFileSync(resolve(repositoryRoot, "docs/install.md"), "utf8");
-const repositoryURL = "https://github.com/ashwingopalsamy/golangskills.com/blob/main";
+const repositoryURL = "https://github.com/ashwingopalsamy/golang-skills/blob/main";
 
 function escapeHTML(value) {
   return value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#39;");

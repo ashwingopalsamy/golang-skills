@@ -1,3 +1,3 @@
-module github.com/ashwingopalsamy/golangskills.com
+module github.com/ashwingopalsamy/golang-skills
 
 go 1.24

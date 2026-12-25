@@ -25,7 +25,7 @@ The package root contains the Codex and Claude Code plugin manifests. Cursor fil
 The npm package is a versioned artifact channel. The open Skills CLI continues to install from the canonical GitHub source:
 
 ```sh
-npx skills add ashwingopalsamy/golangskills.com
+npx skills add ashwingopalsamy/golang-skills
 ```
 
 That command exposes all three collections. Collection-specific generated packages remain available under `plugins/<stable-package-id>/` when an installer requires an individual plugin root.

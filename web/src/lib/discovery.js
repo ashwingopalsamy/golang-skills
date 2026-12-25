@@ -1,5 +1,5 @@
 const siteOrigin = "https://golangskills.com";
-const repositoryURL = "https://github.com/ashwingopalsamy/golangskills.com";
+const repositoryURL = "https://github.com/ashwingopalsamy/golang-skills";
 
 export function fullCatalogText({ catalog, collections, skills }) {
   const out = [
@@ -17,7 +17,7 @@ export function fullCatalogText({ catalog, collections, skills }) {
     "## Installation",
     "",
     "```sh",
-    "npx skills add ashwingopalsamy/golangskills.com",
+    "npx skills add ashwingopalsamy/golang-skills",
     "```",
     "",
     "This is the documented open Skills CLI path. Consult the repository installation guide for current client layouts.",
@@ -70,7 +70,7 @@ export function aiSummary({ catalog, collections, skills }) {
       repository: repositoryURL,
       sourceCatalog: `${repositoryURL}/blob/main/catalog/catalog.json`,
     },
-    install: "npx skills add ashwingopalsamy/golangskills.com",
+    install: "npx skills add ashwingopalsamy/golang-skills",
     benchmark: {
       status: catalog.benchmark.status,
       leadershipClaimEligible: catalog.benchmark.leadership_claim_eligible,
@@ -124,7 +124,7 @@ export function agentGuide({ collections, skills }) {
     "## Install",
     "",
     "```sh",
-    "npx skills add ashwingopalsamy/golangskills.com",
+    "npx skills add ashwingopalsamy/golang-skills",
     "```",
     "",
     "This is the documented open Skills CLI installation path. Consult the repository’s installation guide for client layouts and current compatibility evidence. Do not treat a structural layout check as proof of behavioral performance.",

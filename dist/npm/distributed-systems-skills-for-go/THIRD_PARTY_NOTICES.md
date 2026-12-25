@@ -2,7 +2,7 @@
 
 The canonical skills in this repository are original writing derived from primary technical sources. No competitor skill prose, code examples, scripts, or generated resources are incorporated into the distributed packages.
 
-The following local snapshots were used for comparative research and coverage analysis. Their file identities, commits, license files, and material-item hashes are locked in [`research/corpus-lock.json`](https://github.com/ashwingopalsamy/golangskills.com/blob/main/research/corpus-lock.json).
+The following local snapshots were used for comparative research and coverage analysis. Their file identities, commits, license files, and material-item hashes are locked in [`research/corpus-lock.json`](https://github.com/ashwingopalsamy/golang-skills/blob/main/research/corpus-lock.json).
 
 | Reference | Locked revision | Local license | Use |
 |---|---|---|---|
